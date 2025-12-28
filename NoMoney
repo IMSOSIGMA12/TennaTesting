@@ -1112,7 +1112,7 @@ Empyrean = Start({
 		-- Devesto Cube
 		{ Name = "Reanimate_Spamton",  MeshId = "93839976189892", TextureId = "87530318962700", Offset = CFrame.identity },
     -- Angel Spamton
-		{ Name = "Reanimate_Spamton",  MeshId = "6881003268", TextureId = "6880997881", Offset = CFrame.Angles(0, Rad(180), 0)},
+		{ Name = "Reanimate_Spamton",  MeshId = "6525013171", TextureId = "6524708339", Offset = CFrame.Angles(0, Rad(180), 0)},
 
 	},
 	ApplyDescription = true,
